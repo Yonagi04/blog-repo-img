@@ -1,6 +1,6 @@
 {
   "name": "yonagi-blog-repo-img",
-  "version": "1.1.46",
+  "version": "1.1.47",
   "description": "静态资源仓库",
   "main": "index.js",
   "scripts": {
